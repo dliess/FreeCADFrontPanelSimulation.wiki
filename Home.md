@@ -23,8 +23,9 @@ There is no extra menubutton to define LED-s. Every FreeCAD object can be one. S
 --> Final thought on widgets: The widgets save their "initial position" at creation time. Start and end distances/Angles refer to that position, and all the widgets return to that position when the document gets (re-)loaded.
 
 2. You write your application code(in any language)
-FreeCAD runs a GRPC-server when hitting the green play button, our external application has to play the grpc client part, that is constatntly polling the server for widget values or it can send requests to set for example display pixel values or LED-colors. First you will need generated grpc client code for your choosen application language. Please refer to the grpc homepage to see how to create that. If your choice is python, then everything is fine, code gets grpc-client stub-code has been generated from the .proto-file by the "make"-call you have done while executing the installation steps( hopefully :) )
-It is a good thing to checkout the protos/FPSimulation.proto file, because it contains the client request calls and structures you must use to fire requests to the FreeCAD-server. 
+FreeCAD runs a GRPC-server when hitting the green play button, our external application has to play the grpc client part, that is constatntly polling the server for widget values or it can send requests to set for example display pixel values or LED-colors. First you will need generated grpc client code for your choosen application language. Please refer to the grpc homepage to see how to create that. If your choice is python, then everything is fine, code has already been generated based on the protos/FPSimulation.proto-file by the "make"-call you have executed while doing the installation steps( hopefully :) )
+It is a good thing to checkout the protos/FPSimulation.proto file, because it contains the client request calls and structures you will use to communicate with the FreeCAD grpc-server.
+The cool stuff about that is, you can run it from another mashine if u want, you can craft your own Arduino-lib MOCKS(that will do the grpc client stuff) to link against your Arduino-code (or u wait until I do it, because that was my original intention with this project) 
 
 3. Start simulation mode in freecad and launch application
 
