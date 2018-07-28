@@ -17,6 +17,8 @@ Select the objects you would like to rotate when "turning the knob", the last se
 Object selection goes the same way as in the case of the Rotary Encoder, but here you have to limit the rotation in positive and negative directions.
 * Linear Potentiometer:
 Simply select the objects that you would like to act as a slider and push the menuitem with the linear potentiometer sign on it. You should set the boundary values in both negative and positive directions.
+* LED-s:
+There is no extra menubutton to define LED-s. Every FreeCAD object can be one. Simply refer to it by its Label name.
 
 2. You write your application code(in any language)
 FreeCAD runs a GRPC-server when hitting the green play button, our external application has to play the grpc client part, that is constatntly polling the server for widget values or it can send requests to set for example display pixel values or LED-colors. First you will need generated grpc client code for your choosen application language. Please refer to the grpc homepage to see how to create that. If your choice is python, then everything is fine, code gets grpc-client stub-code has been generated from the .proto-file by the "make"-call you have done while executing the installation steps( hopefully :) )
