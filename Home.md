@@ -12,7 +12,7 @@ Select the objects that should act as the moving-down part of the button. The la
 * Rotary Pushbutton:
 Results in the same widget as the Pushbutton, it only differs in the creation mode. Here the last selected thing must be a surface that defines the rotation axis. Dont be afraid, you can also define additional translation movement.
 * Rotary Encoder:
-Select the objects you would like to rotate when "turning the knob", the last selection should be a surface, that defines the rotation axis, wich goes through the center of mass of that surface. Parameters are self-explanatory(if not, then don't hesitate to ask me :) )
+Select the objects you would like to rotate when "turning the knob", the last selection should be a surface, that defines the rotation axis, wich goes through the center of mass of that surface. You can add pushbutton functionality to the encoder. In simulation mode the press is achieved by pressing the Cntrl key while hovering over the encoder with the mouse pinter. 
 * Rotary Potentiometer:
 Object selection goes the same way as in the case of the Rotary Encoder, but here you have to limit the rotation in positive and negative directions.
 * Linear Potentiometer:
