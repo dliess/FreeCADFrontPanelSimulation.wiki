@@ -1,0 +1,28 @@
+# Usage
+1. Define your HW user interface in FreeCAD
+Define your frontpanel widgets by grouping freecad-objects together by selecting them and clicking on the appropriate menu-icon. In most cases the last selection click defines the movement/rotation axis of the widget.
+Give the widget(its actually a FreeCAD group object) a unique name(=label), because you will refer to it from your external application code. It is usually a good idea to put all the widgets into an own "part" object, so moving them will not cause any problem.
+
+Widget Types:
+
+* Display:
+Select a rectangle shaped plane or a thin box as a display and then click on the Display icon. After that you can set the desired resolution as a parameter.
+* Pushbutton:
+Select the objects that should act as the moving-down part of the button. The last surface determines the linear movement normal vector. You have the possibility to change the push-depth, and also rotation movement, that should be caused by the press. (However if you would like to have rotation movement, better create the widget with the Rotary Pushbutton icon). If you need a switch-like behaviour, you can also choose it in the parameters.
+* Rotary Pushbutton:
+Results in the same widget as the Pushbutton, it only differs in the creation mode. Here the last selected thing must be a surface that defines the rotation axis. Dont be afraid, you can also define additional translation movement.
+* Rotary Encoder:
+Select the objects you would like to rotate when "turning the knob", the last selection should be a surface, that defines the rotation axis, wich goes through the center of mass of that surface. Parameters are self-explanatory(if not, then don't hesitate to ask me :) )
+* Rotary Potentiometer:
+Object selection goes the same way as in the case of the Rotary Encoder, but here you have to limit the rotation in positive and negative directions.
+* Linear Potentiometer:
+Simply select the objects that you would like to act as a slider and push the menuitem with the linear potentiometer sign on it. You should set the boundary values in both negative and positive directions.
+
+2. You write your application code(in any language)
+FreeCAD runs a GRPC-server when hitting the green play button, our external application has to play the grpc client part, that is constatntly polling the server for widget values or it can send requests to set for example display pixel values or LED-colors. First you will need generated grpc client code for your choosen application language. Please refer to the grpc homepage to see how to create that. If your choice is python, then everything is fine, code gets grpc-client stub-code has been generated from the .proto-file by the "make"-call you have done while executing the installation steps( hopefully :) )
+It is a good thing to checkout the protos/FPSimulation.proto file, because it contains the client request calls and structures you must use to fire requests to the FreeCAD-server. 
+
+3. Start simulation mode in freecad and launch application
+
+
+
