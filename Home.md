@@ -4,12 +4,8 @@ Define your frontpanel widgets by grouping freecad-objects together by selecting
 Give the widget(its actually a FreeCAD group object) a unique name(=label), because you will refer to it from your external application code. It is usually a good idea to put all the widgets into an own "part" object, so moving them will not cause any problem.
 
 Widget Types:
-
-[[https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/Display.svg]]
-
-![Display Image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/Display.svg)
-
-* Display:
+* ![Display Image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/Display.svg)
+Display:
 
 Select a rectangle shaped plane or a thin box as a display and then click on the Display icon. After that you can set the desired resolution as a parameter.
 * Touch Surface:
