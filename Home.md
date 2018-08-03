@@ -5,8 +5,8 @@ Give the widget(its actually a FreeCAD group object) a unique name(=label), beca
 
 Widget Types:
 
-* Display:
 [[https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/Display.svg]]
+* Display:
 
 Select a rectangle shaped plane or a thin box as a display and then click on the Display icon. After that you can set the desired resolution as a parameter.
 * Touch Surface:
