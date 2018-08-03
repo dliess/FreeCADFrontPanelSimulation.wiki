@@ -3,10 +3,10 @@
 Define your frontpanel widgets by grouping freecad-objects together by selecting them and clicking on the appropriate menu-icon. In most cases the last selection click defines the movement/rotation axis of the widget.
 Give the widget(its actually a FreeCAD group object) a unique name(=label), because you will refer to it from your external application code. It is usually a good idea to put all the widgets into an own "part" object, so moving them will not cause any problem.
 
-##Widget Types:
+## Widget Types:
+* **Display**:
 ![Display Image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/Display.svg)
 
-Display:
 Select a rectangle shaped plane or a thin box as a display and then click on the Display icon. After that you can set the desired resolution as a parameter.
 * Touch Surface:
 Select 2 Perpendicular edges that cross in one point and then click on the touch-surface icon. The first edge will be the X axis, the second will be the y-axis of the touch rectangle. Now choose the resolution parameters and you are good to go.
