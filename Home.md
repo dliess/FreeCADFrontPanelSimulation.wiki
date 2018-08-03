@@ -7,6 +7,7 @@ Widget Types:
 
 * Display:
 [[https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/Display.svg]]
+
 Select a rectangle shaped plane or a thin box as a display and then click on the Display icon. After that you can set the desired resolution as a parameter.
 * Touch Surface:
 Select 2 Perpendicular edges that cross in one point and then click on the touch-surface icon. The first edge will be the X axis, the second will be the y-axis of the touch rectangle. Now choose the resolution parameters and you are good to go.
