@@ -13,17 +13,33 @@ Select a rectangle shaped plane or a thin box as a display and then click on the
 ![Touch surface image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/TouchSurface.svg)
 
 Select 2 Perpendicular edges that cross in one point and then click on the touch-surface icon. The first edge will be the X axis, the second will be the y-axis of the touch rectangle. Now choose the resolution parameters and you are good to go.
-* Pushbutton:
+
+* **Pushbutton**:
+![Touch surface image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/ButtonRot.svg)
+
 Select the objects that should act as the moving-down part of the button. The last surface determines the linear movement normal vector. You have the possibility to change the push-depth, and also rotation movement, that should be caused by the press. (However if you would like to have rotation movement, better create the widget with the Rotary Pushbutton icon). If you need a switch-like behaviour, you can also choose it in the parameters.
-* Rotary Pushbutton:
+
+* **Rotary Pushbutton**:
+![Touch surface image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/TouchSurface.svg)
+
 Results in the same widget as the Pushbutton, it only differs in the creation mode. Here the last selected thing must be a surface that defines the rotation axis. Dont be afraid, you can also define additional translation movement.
-* Rotary Encoder:
+
+* **Rotary Encoder**:
+![Touch surface image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/TouchSurface.svg)
+
 Select the objects you would like to rotate when "turning the knob", the last selection should be a surface, that defines the rotation axis, wich goes through the center of mass of that surface. You can add pushbutton functionality to the encoder. In simulation mode the press is achieved by pressing the Cntrl key while hovering over the encoder with the mouse pinter. 
-* Rotary Potentiometer:
+
+* **Rotary Potentiometer**:
+![Touch surface image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/TouchSurface.svg)
+
 Object selection goes the same way as in the case of the Rotary Encoder, but here you have to limit the rotation in positive and negative directions.
-* Linear Potentiometer:
+
+* **Linear Potentiometer**:
+![Touch surface image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/TouchSurface.svg)
+
 Simply select the objects that you would like to act as a slider and push the menuitem with the linear potentiometer sign on it. You should set the boundary values in both negative and positive directions.
-* LED-s:
+
+* **LED-s**:
 There is no extra menubutton to define LED-s. Every FreeCAD object can be one. Simply refer to it by its Label name.
 
 --> Final thought on widgets: The widgets save their "initial position" at creation time. Start and end distances/Angles refer to that position, and all the widgets return to that position when the document gets (re-)loaded.
