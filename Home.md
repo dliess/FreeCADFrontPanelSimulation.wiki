@@ -40,8 +40,9 @@ Object selection goes the same way as in the case of the Rotary Encoder, but her
 Simply select the objects that you would like to act as a slider and push the menuitem with the linear potentiometer sign on it. You should set the boundary values in both negative and positive directions.
 
 * **LED-s**:
+![Linear potentiometer image](https://github.com/dliess/FreeCADFrontPanelSimulation/blob/master/icons/LED.svg)
 
-There is no extra menubutton to define LED-s. Every FreeCAD object can be one. Simply refer to it by its Label name.
+Select the objects you want to act as a LED and press the Create LED icon
 
 --> Final thought on widgets: The widgets save their "initial position" at creation time. Start and end distances/Angles refer to that position, and all the widgets return to that position when the document gets (re-)loaded.
 
